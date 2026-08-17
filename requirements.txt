@@ -1,0 +1,18 @@
+# Logging
+# colorama
+
+# Datastore
+sqlalchemy
+# psycopg2-binary
+pymysql
+
+# Data
+
+
+# Data science
+
+
+# AI
+
+
+# Other tools

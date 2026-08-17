@@ -1,0 +1,13 @@
+## conda env config file.
+name: synthetic_dataset
+channels:
+  - conda-forge
+dependencies:
+  - python==3.11 # you can change this to your desired Python version
+ # Jupyter ecosystem
+  - ipython
+  - ipykernel
+  # Dev tools
+  # - 
+
+
